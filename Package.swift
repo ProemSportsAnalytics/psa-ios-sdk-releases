@@ -19,33 +19,33 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "PSATracker",
-            url: "https://github.com/ProemSportsAnalytics/psa-ios-sdk-releases/releases/download/v2.0.4/PSATracker.xcframework.zip",
-            checksum: "c82b532561475d92d98063004388237870a59de4397b55be0fc108c06403dc25"
+            url: "https://github.com/ProemSportsAnalytics/psa-ios-sdk-releases/releases/download/v2.0.5/PSATracker.xcframework.zip",
+            checksum: "c9511b1ab65cf2db0a6bb3b29dbc257f400cac76f6009d5891086708dd8aaff4"
         ),
         .binaryTarget(
             name: "PSACore",
-            url: "https://github.com/ProemSportsAnalytics/psa-ios-sdk-releases/releases/download/v2.0.4/PSACore.xcframework.zip",
-            checksum: "3fc53fba3df05e0b216ca2659a53157c3bb5323382b22c66a55a3d1efe606d8c"
+            url: "https://github.com/ProemSportsAnalytics/psa-ios-sdk-releases/releases/download/v2.0.5/PSACore.xcframework.zip",
+            checksum: "c78abf7c0c50db2b4539fa90ddb5a4e517d83bdf563540cf785c05fb19226718"
         ),
         .binaryTarget(
             name: "PSAMessaging",
-            url: "https://github.com/ProemSportsAnalytics/psa-ios-sdk-releases/releases/download/v2.0.4/PSAMessaging.xcframework.zip",
-            checksum: "a664fd7b08a068233ce5484ab8198ae313b7d787e0b858454fe0f5aaf7186a54"
+            url: "https://github.com/ProemSportsAnalytics/psa-ios-sdk-releases/releases/download/v2.0.5/PSAMessaging.xcframework.zip",
+            checksum: "96a7dd94bc17388fd1114d217527aa16bcacffcd26c66bfbb5dc0278cd71ffde"
         ),
         .binaryTarget(
             name: "PSAInApp",
-            url: "https://github.com/ProemSportsAnalytics/psa-ios-sdk-releases/releases/download/v2.0.4/PSAInApp.xcframework.zip",
-            checksum: "444690982f9730ef3c9e85376e93db2b9b5332fa41199ce2e13bc00419e31866"
+            url: "https://github.com/ProemSportsAnalytics/psa-ios-sdk-releases/releases/download/v2.0.5/PSAInApp.xcframework.zip",
+            checksum: "bb4bc5be0f1df4ceae96ca1e9c35def398465faf2abf2ee5f92772e62644cab1"
         ),
         .binaryTarget(
             name: "PSANotificationService",
-            url: "https://github.com/ProemSportsAnalytics/psa-ios-sdk-releases/releases/download/v2.0.4/PSANotificationService.xcframework.zip",
-            checksum: "389d61774e5915626e2efeff32847c5cb53915db54d37a525bf6864a83e840a5"
+            url: "https://github.com/ProemSportsAnalytics/psa-ios-sdk-releases/releases/download/v2.0.5/PSANotificationService.xcframework.zip",
+            checksum: "4ff87906919c3fd013cdbfb89b5df90915740752525c44f68b3c578555cb9113"
         ),
         .binaryTarget(
             name: "PSANotificationContent",
-            url: "https://github.com/ProemSportsAnalytics/psa-ios-sdk-releases/releases/download/v2.0.4/PSANotificationContent.xcframework.zip",
-            checksum: "9cb684cc0fe0e23db19a8f9731abe9c2ebd907aafc169ef338052ae911d7421f"
+            url: "https://github.com/ProemSportsAnalytics/psa-ios-sdk-releases/releases/download/v2.0.5/PSANotificationContent.xcframework.zip",
+            checksum: "8c5d74634d15af50e79d8be3e8668e56c498f8572514b00e60adcfd66024e4d2"
         ),
     ]
 )
